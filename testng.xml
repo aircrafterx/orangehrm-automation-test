@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" parallel="methods" name="Test">
+    <classes>
+      <class name="com.Tests.DashboardTests"/>
+      <class name="com.Tests.LoginTests"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
